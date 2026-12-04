@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>See Inventory — Supervisor</title>
+<link rel="icon" href="data:image/jpeg;base64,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">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#FBF3E4;color:#3A2A1A}
+header{background:#8E1616;color:#fff;padding:10px 120px 10px 16px;position:relative;display:flex;align-items:center;min-height:48px;box-sizing:border-box}
+.header-user{position:absolute;top:50%;transform:translateY(-50%);right:12px;text-align:right;font-size:13px;display:flex;align-items:center;gap:6px}
+.header-user button{background:rgba(255,255,255,.2);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:14px;padding:4px 10px;font-size:12px;cursor:pointer;margin-top:4px}
+header h1{margin:0;font-size:22px}
+header p{margin:4px 0 0;opacity:.9;font-size:13px}
+main{width:100%;max-width:none;margin:0;padding:14px 12px 120px;box-sizing:border-box}
+.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 10px rgba(142,22,22,.08)}
+.btn{border:none;border-radius:12px;padding:12px 16px;font-size:15px;font-weight:700;cursor:pointer;width:100%}
+.btn.primary{background:#8E1616;color:#fff}
+.btn.secondary{background:#F0E2C8;color:#8E1616}
+.btn.ghost{background:transparent;color:#8E1616;border:1px solid #EAD9B8}
+label.f{display:block;margin:12px 0 6px;font-weight:700;font-size:14px}
+input{width:100%;padding:12px;border:1px solid #EAD9B8;border-radius:10px;font-size:16px;background:#fff}
+.muted{color:#9A7B4F;font-size:14px}
+.branch-section{margin:22px 0}
+.branch-head{background:#8E1616;color:#fff;padding:12px 14px;border-radius:12px;font-weight:800;font-size:17px;display:flex;justify-content:space-between;align-items:center}
+.branch-head span{font-size:13px;font-weight:600;opacity:.9}
+.inv-card{position:relative;overflow:visible;background:#fff;border-radius:12px;padding:14px;margin:10px 0;border:1px solid #F0E2C8;cursor:pointer}
+.inv-card:active{transform:scale(.99)}
+.inv-card b{font-size:16px}
+.inv-meta{color:#9A7B4F;font-size:13px;margin-top:4px}
+.detail-prod{background:#fff;border-radius:10px;padding:12px;margin:8px 0;border:1px solid #F0E2C8}
+.detail-prod b{font-size:15px}
+.line{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px dashed #F0E2C8;font-size:14px}
+.line.hl{background:#FFF3E0;border:1px solid #E8C88A;border-radius:8px;padding:6px 8px;margin:4px 0;font-weight:700}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;background:#3A2A1A;color:#fff;padding:10px 16px;border-radius:20px;font-size:14px;z-index:99}
+.hidden{display:none!important}
+.mainnav{display:flex;gap:6px;margin-bottom:16px;justify-content:center;background:#F5E6CC;padding:6px;border-radius:16px;max-width:520px;margin-left:auto;margin-right:auto;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.mainnav button{flex:1;padding:12px 0;font-size:14px;text-align:center;box-sizing:border-box;border:none;border-radius:12px;background:transparent;color:#8E1616;font-weight:700;cursor:pointer;transition:all .2s}
+.mainnav button.active{background:#8E1616;color:#fff;box-shadow:0 2px 6px rgba(142,22,22,.35)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px}
+.tabs button{flex:0 0 auto;padding:10px 16px;border:none;border-radius:10px;background:transparent;color:#8E1616;font-weight:700;cursor:pointer;transition:all .2s}
+.tabs button.active{background:#8E1616;color:#fff}
+.resumen-lines{margin-top:6px}
+.resumen-line{display:flex;justify-content:space-between;gap:8px;align-items:baseline;border-bottom:1px dashed #F0E2C8;padding:4px 0;font-size:14px}
+.resumen-line:last-child{border-bottom:none}
+.resumen-val{font-weight:700;color:#3A2A1A;white-space:nowrap}
+.resumen-val b{color:#8E1616}
+.resumen-line.hl{background:#FFF3E0;border:1px solid #F0D9B0;border-radius:8px;padding:6px 8px;margin:2px -4px;font-weight:700}
+.resumen-line.hl .resumen-val{font-size:16px}
+.resumen-line.hl .resumen-val b{color:#8E1616;font-size:16px}
+.prod{background:#fff;border-radius:10px;padding:12px;margin:8px 0;border:1px solid #F0E2C8}
+.prod-head{display:flex;justify-content:space-between;align-items:baseline}
+.um{color:#8E1616;font-weight:700;font-size:12px}
+h3.sec{margin:16px 0 6px;color:#8E1616}
+  @media print{
+    @page{size:letter portrait;margin:5mm}
+    html,body{background:#fff!important;color:#000;font-size:10pt!important;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+    header,nav,main,#toast,#login-gate{display:none!important}
+    #topbar,#quicknav{display:none!important}
+    #printSheet{display:block!important;font-family:Arial,Helvetica,sans-serif;color:#000;font-size:9.8pt;line-height:1.2}
+    #printSheet .psheet{border:2px solid #000;padding:4.7pt 6.8pt}
+    #printSheet tr{page-break-inside:avoid}
+    #printSheet table.phead{width:100%;border-collapse:collapse;margin-bottom:2.3pt}
+    #printSheet table.phead td{border:1px solid #000;padding:3pt 6pt;font-size:9.8pt;line-height:1.2;vertical-align:middle}
+    #printSheet table.phead td b{font-size:9.4pt}
+    #printSheet table.phead td.plogo{text-align:center;width:24%;vertical-align:middle}
+    #printSheet .pupd{text-align:right;font-size:7.7pt}
+    #printSheet table.ptable{width:100%;border-collapse:collapse;margin:0 0 2.3pt;table-layout:fixed}
+    #printSheet table.ptable th,#printSheet table.ptable td{border:1px solid #000;padding:1.2pt 3.4pt;font-size:8.1pt;line-height:1.12}
+    #printSheet table.ptable th{text-align:center;font-weight:700}
+    /* Encabezado Dev/Mer (4ª casilla de encabezado en INGREDIENTES y en las
+       tablas pareadas): permitir que "Dev/Mer" se parta en dos líneas
+       ("Dev/" sobre "Mer") para que quepa en su casilla sin salirse. */
+    #printSheet table.ptable th:nth-child(4){overflow-wrap:anywhere;font-size:7.7pt}
+    /* Casilla de parciales en las tablas pareadas: una sola columna donde
+       se guardan los datos de cuarto frío (izquierda) y cocina (derecha). */
+    #printSheet table.ptable td.pp{padding:2pt 0.6pt;font-size:6.4pt}
+    #printSheet table.ptable td.pp .ppf{display:flex;justify-content:space-between}
+    #printSheet table.ptable td.pn{text-align:left}
+    #printSheet table.ptable td.um{text-align:center;font-size:7.7pt}
+    #printSheet table.ptable td.num{text-align:right;white-space:nowrap}
+    #printSheet table.ptable tr.band th{background:#d9d9d9;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+    #printSheet table.ppair{width:100%;border-collapse:collapse;margin:0 0 2.3pt;table-layout:fixed}
+    #printSheet table.ppair>tbody>tr>td{border:none;padding:0 1.7pt;vertical-align:top}
+    #printSheet table.ppair>tbody>tr>td:first-child{padding-left:0}
+    #printSheet table.ppair>tbody>tr>td:last-child{padding-right:0}
+    #printSheet table.psigns{width:100%;border-collapse:collapse;margin-top:20mm}
+    #printSheet table.psigns td{border:none;text-align:center;font-size:8.5pt;padding:0 10pt}
+    #printSheet table.psigns .ln{border-top:1px solid #000}
+    #printSheet table.psigns .lb{padding-top:1.7pt}
+  }
+
+
+@media (max-width:768px){
+  header{padding:12px 90px 12px 12px !important; min-height:56px}
+  header h1{font-size:18px !important}
+  .header-user{font-size:12px; right:8px}
+  main{padding:12px !important}
+  .card{padding:12px !important}
+  .inv-card{position:relative;overflow:visible;padding:10px !important}
+  #branches > div{display:block !important}
+  #branches > div > div{width:100% !important; min-width:0 !important; margin-bottom:12px}
+  .cal-day{padding:6px 1px !important; font-size:12px}
+  #pdf-modal > div{width:96% !important; max-height:92vh}
+  .btn{padding:10px 12px; font-size:14px}
+  input,select,textarea{font-size:16px}
+}
+
+@media (min-width:1024px){
+  main{padding:24px 32px !important}
+  .card{padding:16px !important; font-size:14px}
+  .inv-card{position:relative;overflow:visible;padding:12px !important; font-size:14px}
+  .cal-day{padding:10px 3px !important; font-size:14px !important}
+  #branches > div > div{flex:1 1 45% !important}
+  header h1{font-size:26px !important}
+}
+.per-btn{padding:10px 16px;border:none;border-radius:10px;background:transparent;color:#8E1616;font-weight:700;cursor:pointer;transition:all .2s;white-space:nowrap}.per-btn.active{background:#8E1616;color:#fff;box-shadow:0 2px 6px rgba(142,22,22,.35)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes popIn{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+.card,.inv-card{animation:fadeUp .25s ease both}
+.mainnav button,.per-btn,.tabs button{transition:transform .15s ease,background .2s ease}
+.mainnav button:active,.per-btn:active,.tabs button:active{transform:scale(.97)}
+#rev-modal{animation:fadeIn .2s ease}
+#rev-modal>div{animation:popIn .2s ease}
+.cal-day{transition:transform .15s ease}
+.cal-day:active{transform:scale(.95)}
+</style>
+</head>
+<body>
+<header>
+  <div style="display:flex;align-items:center;gap:10px">
+    <img src="data:image/jpeg;base64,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" alt="Logo" style="height:30px;width:30px;vertical-align:middle;border-radius:6px">
+    <div><h1 style="margin:0">See Inventory</h1>
+  <p style="margin:4px 0 0;opacity:.9;font-size:13px">Inventarios de tus sucursales · Fanáticos de la Pizza</p></div></div>
+  <div class="header-user hidden" id="header-user">
+    <span id="sup-name" style="text-transform:uppercase;font-weight:700"></span>
+    <span style="opacity:.7"> | </span>
+    <button id="btn-logout" style="background:none;border:none;color:#fff;cursor:pointer;font-size:13px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:4px"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg> Cerrar sesión</button>
+  </div>
+</header>
+<main>
+  <div id="loading-view" class="card"><p class="muted">Cargando…</p></div>
+  <div id="login-view" class="card hidden">
+    <h2 style="margin-top:0">Iniciar sesión</h2>
+    <p class="muted">Supervisor</p>
+    <label class="f">Usuario</label>
+    <input id="user" autocomplete="username" placeholder="Usuario">
+    <label class="f">Contraseña</label>
+    <input id="pass" type="password" autocomplete="current-password" placeholder="Contraseña">
+    <p id="login-err" class="muted" style="color:#8E1616"></p>
+    <button class="btn primary" id="btn-login">Entrar</button>
+  </div>
+
+  <div id="app-view" class="hidden">
+    <nav class="mainnav no-print">
+      <button class="active" data-nav="resumen">Resumen</button>
+      <button data-nav="calendario">Calendario</button>
+      <button data-nav="sucursales">Sucursales</button>
+    </nav>
+    <div id="branches"></div>
+    <div id="detail" class="hidden"></div>
+  <div id="pdf-modal" class="hidden" style="position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:100;display:flex;align-items:center;justify-content:center">
+    <div class="card" style="width:92%;max-width:900px;max-height:90vh;overflow:auto">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+        <b>Vista previa PDF</b>
+        <div style="display:flex;gap:6px">
+          <button id="pdf-zoom-out" class="btn ghost">−</button>
+          <button id="pdf-zoom-in" class="btn ghost">+</button>
+          <button id="pdf-close" class="btn ghost">✕</button>
+        </div>
+      </div>
+      <div id="pdf-view" style="transform-origin:top left"></div>
+    </div>
+  </div>
+  </div>
+</main>
+<div id="printSheet" style="display:none"></div>
+<div id="toast" class="toast hidden"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script>
+const SUPABASE_URL="https://edbkdmyiydnscvkenplp.supabase.co";
+const SUPABASE_KEY="sb_publishable_B96vKWPFFVNNc6J5WTJbHQ_h-MaMjLR";
+const sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY,{auth:{persistSession:true,autoRefreshToken:true}});
+const $=id=>document.getElementById(id);
+function toast(m){const t=$("toast");t.textContent=m;t.classList.remove("hidden");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.add("hidden"),2600);}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function normUser(u){return String(u||"").trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,".").replace(/^\.+|\.+$/g,"");}
+function emailFromUser(u){return normUser(u)+"@keepinventory.local";}
+
+const SECTIONS=["CAJAS","TORTILLAS","INGREDIENTES","SALSAS","ADEREZOS","REFRESCOS","DESECHABLES"];
+const PRODUCTS=[
+ {id:"caja-familiar-qp",sec:"CAJAS",name:"Caja familiar QP",um:"Pieza"},
+ {id:"caja-chica",sec:"CAJAS",name:"Caja Chica",um:"Pieza"},
+ {id:"tortilla-familiar",sec:"TORTILLAS",name:"Tortilla Familiar",um:"Pieza"},
+ {id:"tortilla-chica",sec:"TORTILLAS",name:"Tortilla Chica",um:"Pieza"},
+ {id:"tortilla-canelo",sec:"TORTILLAS",name:"Tortilla Canelo",um:"Pieza"},
+ {id:"tortilla-sarten",sec:"TORTILLAS",name:"Tortilla Sartén",um:"Pieza"},
+ {id:"adobada-cocida",sec:"INGREDIENTES",name:"Adobada cocida",um:"KG"},
+ {id:"boneless",sec:"INGREDIENTES",name:"Boneless Porción",um:"Porción"},
+ {id:"cajeta",sec:"INGREDIENTES",name:"Cajeta",um:"KG"},
+ {id:"cebolla-morada",sec:"INGREDIENTES",name:"Cebolla morada",um:"KG"},
+ {id:"chorizo-cocido",sec:"INGREDIENTES",name:"Chorizo cocido",um:"KG"},
+ {id:"glaseado",sec:"INGREDIENTES",name:"Glaseado",um:"KG"},
+ {id:"goma-pasta",sec:"INGREDIENTES",name:"Goma para pasta",um:"KG"},
+ {id:"jalapeno",sec:"INGREDIENTES",name:"Jalapeño en salmuera",um:"KG"},
+ {id:"jamon",sec:"INGREDIENTES",name:"Jamón",um:"KG"},
+ {id:"mantequilla",sec:"INGREDIENTES",name:"Mantequilla preparada",um:"KG"},
+ {id:"pasta-pizza",sec:"INGREDIENTES",name:"Pasta p/ Pizza",um:"KG"},
+ {id:"pepperoni",sec:"INGREDIENTES",name:"Pepperoni",um:"KG"},
+ {id:"pina",sec:"INGREDIENTES",name:"Piña",um:"KG"},
+ {id:"queso",sec:"INGREDIENTES",name:"Queso",um:"KG"},
+ {id:"queso-crema",sec:"INGREDIENTES",name:"Queso Crema",um:"KG"},
+ {id:"salchicha-italiana",sec:"INGREDIENTES",name:"Salchicha italiana",um:"KG"},
+ {id:"salchicha-polaca",sec:"INGREDIENTES",name:"Salchicha polaca",um:"KG"},
+ {id:"tocino",sec:"INGREDIENTES",name:"Tocino cocido",um:"KG"},
+ {id:"salsa-habanera-sobre",sec:"SALSAS",name:"Salsa Habanera sobre",um:"Pieza"},
+ {id:"salsa-tradicional-sobre",sec:"SALSAS",name:"Salsa tradicional sobre",um:"Pieza"},
+ {id:"salsa-catsup-botella",sec:"SALSAS",name:"Salsa catsup botella",um:"Pieza"},
+ {id:"salsa-habanera-botella",sec:"SALSAS",name:"Salsa Habanera botella",um:"Pieza"},
+ {id:"salsa-tradicional-botella",sec:"SALSAS",name:"Salsa tradicional botella",um:"Pieza"},
+ {id:"aderezo-ranch",sec:"ADEREZOS",name:"Aderezo Ranch",um:"KG"},
+ {id:"aderezo-chipotle",sec:"ADEREZOS",name:"Aderezo chipotle",um:"KG"},
+ {id:"salsa-mango-habanero",sec:"ADEREZOS",name:"Salsa mango habanero",um:"KG"},
+ {id:"salsa-buffalo",sec:"ADEREZOS",name:"Salsa Buffalo",um:"KG"},
+ {id:"salsa-bbq",sec:"ADEREZOS",name:"Salsa BB,Q",um:"KG"},
+ {id:"pepsi-400",sec:"REFRESCOS",name:"Pepsi 400 ml",um:"Pieza"},
+ {id:"pepsi-600",sec:"REFRESCOS",name:"Pepsi 600 ml",um:"Pieza"},
+ {id:"sevenup-600",sec:"REFRESCOS",name:"7 Up 600 ml",um:"Pieza"},
+ {id:"manzana-600",sec:"REFRESCOS",name:"Manzana Sol 600 ml",um:"Pieza"},
+ {id:"lipton-600",sec:"REFRESCOS",name:"Lipton Te 600 ml",um:"Pieza"},
+ {id:"epura-jugo-330",sec:"REFRESCOS",name:"Epura Jugo 330 ml",um:"Pieza"},
+ {id:"epura-agua-1l",sec:"REFRESCOS",name:"Epura Agua 1 litro",um:"Pieza"},
+ {id:"pepsi-2l",sec:"REFRESCOS",name:"Pepsi 2 lts",um:"Pieza"},
+ {id:"sevenup-2l",sec:"REFRESCOS",name:"7 Up 2 lts",um:"Pieza"},
+ {id:"manzana-2l",sec:"REFRESCOS",name:"Manzana Sol 2 lts",um:"Pieza"},
+ {id:"domo-negro",sec:"DESECHABLES",name:"Domo negro c/ tapa",um:"PZA"},
+ {id:"tenedor",sec:"DESECHABLES",name:"Tenedor desechable",um:"PZA"},
+ {id:"contenedor-2oz",sec:"DESECHABLES",name:"Contenedor 2 oz sufle",um:"PZA"},
+ {id:"tapa-contenedor-2oz",sec:"DESECHABLES",name:"Tapa contenedor 2 oz",um:"PZA"},
+ {id:"vaso-animado",sec:"DESECHABLES",name:"Vaso animado ICEE",um:"PZA"},
+ {id:"vaso-regular",sec:"DESECHABLES",name:"Vaso regular ICEE",um:"PZA"},
+ {id:"popote",sec:"DESECHABLES",name:"Popote",um:"PZA"},
+ {id:"tapa-domo",sec:"DESECHABLES",name:"Tapa domo Pet",um:"PZA"}
+];
+const PROD_MAP={}; PRODUCTS.forEach(p=>PROD_MAP[p.id]=p);
+function fmtPart(obj){
+  if(!obj||typeof obj!=="object")return "";
+  const parts=[];
+  const labels={cajas:"Cajas",sueltas:"Sueltas",bascula:"Báscula (kg)",pesoBolsa:"Peso paquete suelto (kg)",envases:"Envases",bolsas:"Paquetes",vacias:"Vacías",dev:"Devolución/Merma",flavors:"Especialidades"};
+  Object.keys(obj).forEach(k=>{
+    const v=obj[k];
+    if(v===""||v===null||v===undefined) return;
+    if(k==="flavors"&&typeof v==="object"){
+      const fl=Object.keys(v).map(code=>code+": "+(v[code].cajas||0)+" cajas, "+(v[code].sueltas||0)+" sueltas").join(" · ");
+      if(fl) parts.push("Especialidades: "+fl);
+      return;
+    }
+    if(Array.isArray(v)){
+      const arr=v.filter(x=>x!==""&&x!==null&&x!==undefined);
+      if(arr.length) parts.push((labels[k]||k)+": "+arr.join(", "));
+      return;
+    }
+    if(typeof v==="object") return;
+    if(String(v)==="0" && k!=="cajas" && k!=="sueltas") {}
+    parts.push((labels[k]||k)+": "+v);
+  });
+  return parts.join(" · ");
+}
+
+function fechaLarga(iso){if(!iso)return "Sin fecha";const d=new Date(iso+"T12:00:00");if(isNaN(d))return iso;return d.toLocaleDateString("es-MX",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).replace(/^\w/,c=>c.toUpperCase());}
+function hora12(hhmm){if(!hhmm)return "";const m=String(hhmm).match(/^(\d{1,2}):(\d{2})/);if(!m)return hhmm;let h=parseInt(m[1],10);const min=m[2];const ap=h>=12?"pm":"am";h=h%12||12;return h+":"+min+" "+ap;}
+
+let currentUser=null, currentProfile=null, branches=[], inventories=[]; let _loaded=false;
+
+async function doLogin(){
+  const u=$("user").value.trim(), p=$("pass").value;
+  if(!u||!p){$("login-err").textContent="Escribe usuario y contraseña";return;}
+  $("login-err").textContent="";
+  const {error}=await sb.auth.signInWithPassword({email:emailFromUser(u),password:p});
+  if(error){const m="Usuario o contraseña incorrectos. Intenta de nuevo.";$("login-err").textContent=m;$("login-err").style.color="#8E1616";$("login-err").style.fontWeight="700";toast(m);return;}
+  await boot();
+}
+async function boot(){
+  const {data:{user}}=await sb.auth.getUser();
+  $("loading-view").classList.add("hidden");
+  if(!user){$("login-view").classList.remove("hidden");$("app-view").classList.add("hidden");return;}
+  currentUser=user;
+  // perfil
+  const {data:prof}=await sb.from("profiles").select("*").eq("id",user.id).maybeSingle();
+  currentProfile=prof;
+  if(!prof || prof.role!=="supervisor"){
+    $("login-err").textContent="Esta cuenta no es de supervisor.";
+    await sb.auth.signOut();
+    $("login-view").classList.remove("hidden");
+    $("app-view").classList.add("hidden");
+    return;
+  }
+  $("header-user").classList.remove("hidden");
+  $("sup-name").textContent = prof ? (prof.name||prof.email||"Supervisor") : (user.email||"Supervisor");
+  // sucursales asignadas
+  const {data:assign,error:ae}=await sb.from("supervisor_sucursales").select("branch").eq("supervisor_id",user.id);
+  if(ae){toast("Error cargando sucursales: "+ae.message);}
+  branches=(assign||[]).map(r=>r.branch).filter(Boolean);
+  $("login-view").classList.add("hidden");
+  $("app-view").classList.remove("hidden");
+  $("detail").classList.add("hidden");
+  const savedTab=localStorage.getItem("see-tab")||"resumen";
+  document.querySelectorAll(".mainnav button").forEach(x=>x.classList.toggle("active",x.dataset.nav===savedTab));
+  await loadInventories();
+  if(savedTab==="calendario" || savedTab==="sucursales"){
+    const btn=document.querySelector('.mainnav button[data-nav="'+savedTab+'"]');
+    if(btn) btn.click();
+  }
+}
+async function loadInventories(){
+  const box=$("branches");
+  if(!branches.length){box.innerHTML='<div class="card"><p class="muted">No tienes sucursales asignadas todavía. Pídele a Alejandro que te asigne.</p></div>';return;}
+  box.innerHTML='<div class="card"><p class="muted">Cargando inventarios…</p></div>';
+  const since=new Date(); since.setMonth(since.getMonth()-6);
+  const sinceStr=since.toISOString().slice(0,10);
+  const {data,error}=await sb.from("inventories").select("*").in("branch",branches).gte("fecha",sinceStr).order("fecha",{ascending:false});
+  if(error){box.innerHTML='<div class="card"><p class="muted" style="color:#8E1616">Error: '+esc(error.message)+'</p></div>';return;}
+  inventories=data||[];
+  // Manager name per branch
+  try{
+    const {data:profs}=await sb.from("supervisor_branch_managers").select("branch,usuario").in("branch",branches);
+    window._managers={};
+    (profs||[]).forEach(pr=>{ window._managers[pr.branch]=pr.usuario||"Gerente"; });
+  }catch(e){}
+  // Fallback: manager name from latest inventory per branch
+  if(!window._managers) window._managers={};
+  branches.forEach(br=>{
+    if(!window._managers[br]){
+      const list=inventories.filter(i=>(i.branch||(i.data&&i.data.header&&i.data.header.sucursal))===br);
+      if(list.length){
+        const latest=list[0];
+        const hdr=(latest.data&&latest.data.header)||{};
+        window._managers[br]=hdr.hechoPor||latest.user_name||latest._by||"—";
+      }
+    }
+  });
+  _loaded=true;
+  const activeNav=document.querySelector('.mainnav button.active');
+  if(activeNav) activeNav.click(); else renderBranches();
+}
+let activeBranch=null;
+function renderBranches(){
+  const box=$("branches");
+  if(!branches.length){box.innerHTML='<div class="card"><p class="muted">No tienes sucursales asignadas todavía.</p></div>';return;}
+  if(!activeBranch || !branches.includes(activeBranch)) activeBranch=branches[0];
+  const byBranch={};
+  branches.forEach(b=>byBranch[b]=[]);
+  inventories.forEach(inv=>{ const b=inv.branch||(inv.data&&inv.data.header&&inv.data.header.sucursal)||"Sin sucursal"; if(!byBranch[b])byBranch[b]=[]; byBranch[b].push(inv); });
+  let h='<div class="tabs">';
+  branches.forEach(b=>{ h+='<button class="'+(b===activeBranch?'active':'')+'" data-branch="'+esc(b)+'">'+esc(b)+'</button>'; });
+  h+='</div><div style="display:flex;align-items:center;gap:8px;max-width:320px;margin:0 0 12px;background:#FFF;border:1px solid #F0E2C8;border-radius:10px;padding:6px 10px"><span style="font-size:16px">🔍</span><input id="inv-search" type="text" placeholder="Buscar por día" style="flex:1;border:none;outline:none;padding:4px 0;font-size:14px"></div>';
+  const list=byBranch[activeBranch]||[];
+  h+='<div class="branch-section"><div class="branch-head"><span>'+esc(activeBranch)+'</span><span>'+list.length+' inventario'+(list.length===1?'':'s')+'</span></div>';
+  if(!list.length) h+='<div class="card"><p class="muted">Sin inventarios en este periodo.</p></div>';
+  const byMonth={};
+  list.forEach(inv=>{const f=(inv.data&&inv.data.header&&inv.data.header.fecha)||inv.fecha||""; const m=f?f.slice(0,7):"sin-fecha"; if(!byMonth[m])byMonth[m]=[]; byMonth[m].push(inv);});
+  Object.keys(byMonth).sort().reverse().forEach(mk=>{
+    const ml=byMonth[mk];
+    const [y,mo]=mk.split("-");
+    const monthName = mo ? new Date(y, parseInt(mo,10)-1, 1).toLocaleDateString("es-MX",{month:"long",year:"numeric"}).replace(/^\w/,c=>c.toUpperCase()) : "Sin fecha";
+    h+='<div style="margin:12px 0 6px;font-weight:700;color:#8E1616">'+esc(monthName)+' · '+ml.length+' inventario'+(ml.length===1?'':'s')+'</div>';
+    ml.forEach(inv=>{
+    const d=inv.data||{};
+    const hdr=d.header||{};
+    const fecha=hdr.fecha||inv.fecha||"";
+    const hora=hdr.hora||"";
+    const quien=hdr.hechoPor||inv.user_name||d._by||"";
+    h+='<div class="inv-card" data-id="'+esc(inv.id)+'"><b>'+esc(fechaLarga(fecha))+(hora?(' · '+esc(hora12(hora))):'')+'</b><div class="inv-meta">'+esc(hdr.turno?('Turno '+hdr.turno+' · '):'')+(quien?('Realizado por '+esc(quien)):'')+'</div></div>';
+    });
+  });
+  h+='</div>';
+  box.innerHTML=h;
+  box.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{activeBranch=b.dataset.branch;renderBranches();}));
+  const si=$("inv-search");
+  if(si){ si.addEventListener("input",()=>{ const q=si.value.toLowerCase().trim(); box.querySelectorAll(".inv-card[data-id]").forEach(el=>{ el.style.display=(!q||el.textContent.toLowerCase().includes(q))?"":"none"; }); }); }
+  box.querySelectorAll(".inv-card").forEach(el=>el.addEventListener("click",()=>showDetail(el.dataset.id)));
+}
+async function showDetail(id){
+  const inv=inventories.find(x=>x.id===id);
+  if(!inv)return;
+  try{
+    if(inv.data && inv.data._cfg){ CFG=inv.data._cfg; compatCfg(); }
+    else { const {data:cfgRow}=await sb.from("branch_configs").select("config").eq("branch",inv.branch).maybeSingle(); if(cfgRow && cfgRow.config){ CFG=cfgRow.config; compatCfg(); } else { CFG=defaultCfg(); compatCfg(); } }
+  }catch(e){}
+  const d=inv.data||{};
+  const hdr=d.header||{};
+  const det=$("detail");
+  let h='';
+  h+='<h2 style="margin:12px 0 6px">Resumen</h2>';
+  h+='<div class="card"><p class="muted" style="margin:0"><b>'+esc(hdr.sucursal||inv.branch||"Sin sucursal")+'</b></p><p class="muted" style="margin:4px 0 0">'+esc(fechaLarga(hdr.fecha||inv.fecha||""))+(hdr.hora?(' · '+esc(hora12(hdr.hora))):"")+(hdr.turno?(' · '+esc(hdr.turno)):"")+'</p>'+((hdr.hechoPor||inv.user_name)?('<p class="muted" style="margin:4px 0 0">Realizado por '+esc(hdr.hechoPor||inv.user_name)+'</p>'):"")+'</div>';
+  h+='<button class="btn primary no-print" id="btn-print" style="width:100%;margin:8px 0;text-align:center;display:block">🖨️ Imprimir / Compartir PDF</button>';
+  h+='<div style="margin:10px 0 4px"><input type="search" id="see-search" placeholder="🔍 Buscar producto..." autocomplete="off" style="width:100%;padding:10px 12px;font-size:15px;border:1px solid #EAD9B8;border-radius:10px;background:#fff;color:#3A2A1A"></div><p class="muted" id="see-no-results" hidden style="margin:4px 0">Sin resultados para esa búsqueda.</p>';
+  try{ h+=resumenHtml(d); }catch(e){ h+='<div class="card"><p style="color:#8E1616">Error mostrando resumen: '+esc(e.message)+'</p></div>'; toast('Error: '+e.message); }
+  det.innerHTML=h;
+  det.classList.remove("hidden");
+  const sInput=$("see-search");
+  if(sInput){ sInput.addEventListener("input",()=>{
+    const q=sInput.value.trim().toLowerCase();
+    let any=false;
+    det.querySelectorAll(".resumen-prod").forEach(el=>{
+      const name=(el.dataset.name||"").toLowerCase();
+      const show=!q||name.includes(q);
+      el.style.display=show?"":"none";
+      if(show) any=true;
+    });
+    det.querySelectorAll(".sec").forEach(sec=>{
+      let n=sec.nextElementSibling; let has=false;
+      while(n && !n.classList.contains("sec")){ if(n.classList.contains("resumen-prod") && n.style.display!=="none") has=true; n=n.nextElementSibling; }
+      sec.style.display=has?"":"none";
+    });
+    const nr=$("see-no-results"); if(nr) nr.hidden=any;
+  }); }
+  $("branches").classList.add("hidden");
+  history.pushState({detail:id},"");
+  const popHandler=()=>{ if(history.state && history.state.detail===id){ det.classList.remove("hidden"); $("branches").classList.add("hidden"); } else { det.classList.add("hidden"); $("branches").classList.remove("hidden"); window.scrollTo(0,0); } };
+  window.addEventListener("popstate",popHandler);
+  const genBtn=$("btn-gen-pdf");
+  if(genBtn){ genBtn.addEventListener("click",async()=>{
+    genBtn.textContent="Generando PDF..."; genBtn.disabled=true;
+    try{
+      const wrap=document.createElement("div"); wrap.innerHTML=printSheetHtml(inv.data||{}); wrap.style.cssText="position:fixed;left:0;top:0;width:794px;background:#fff;color:#000;z-index:9999;overflow:visible"; document.body.appendChild(wrap);
+      await new Promise(r=>setTimeout(r,150));
+      const pdfBlob=await html2pdf().set({margin:8,filename:"tmp.pdf",image:{type:"jpeg",quality:0.98},html2canvas:{scale:2,useCORS:true,windowWidth:794,scrollY:0},jsPDF:{unit:"mm",format:"letter",orientation:"portrait"}}).from(wrap).outputPdf("blob");
+      document.body.removeChild(wrap);
+      const pdfPath=(inv.branch||"sin-sucursal")+"/"+((inv.data&&inv.data.header&&inv.data.header.fecha)||inv.fecha||"sin-fecha")+"_"+inv.id+".pdf";
+      const {error:upErr}=await sb.storage.from("inventory-pdfs").upload(pdfPath,pdfBlob,{contentType:"application/pdf",upsert:true});
+      if(upErr) throw upErr;
+      const {data:pub}=sb.storage.from("inventory-pdfs").getPublicUrl(pdfPath);
+      await sb.from("inventories").update({pdf_url:pub.publicUrl}).eq("id",inv.id);
+      genBtn.outerHTML='<a href="'+pub.publicUrl+'" target="_blank" class="btn primary no-print" style="width:100%;margin:8px 0;display:block;text-align:center;text-decoration:none;box-sizing:border-box">📄 Ver PDF</a>';
+      toast("PDF generado y guardado");
+    }catch(e){ genBtn.textContent="Error al generar PDF"; genBtn.disabled=false; toast("Error: "+e.message); }
+  }); }
+  $("btn-print").addEventListener("click",async()=>{
+    try{
+      const {data:cfgRow}=await sb.from("branch_configs").select("config").eq("branch",inv.branch).maybeSingle();
+      if(cfgRow && cfgRow.config){ CFG=cfgRow.config; compatCfg(); }
+      const el=document.getElementById("printSheet");
+      el.innerHTML=printSheetHtml(inv.data||{});
+      el.style.display="block";
+      window.print();
+      setTimeout(()=>{el.style.display="none";el.innerHTML="";},1000);
+    }catch(e){toast("Error generando PDF: "+e.message);}
+  });
+window.scrollTo(0,0);
+}
+document.querySelectorAll(".mainnav button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".mainnav button").forEach(x=>x.classList.remove("active"));
+  b.classList.add("active");
+  const view=b.dataset.nav;
+  try{localStorage.setItem("see-tab",view);}catch(e){}
+  $("detail").classList.add("hidden");
+  $("branches").classList.remove("hidden");
+  if(view==="resumen"){
+    const supName=(currentProfile&&(currentProfile.user_name||currentProfile.email))||"Supervisor";
+    const displayName=supName.includes("@")?supName.split("@")[0].replace(/\./g," ").toUpperCase():supName.toUpperCase();
+    function localDateStr(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+    let period=localDateStr(new Date());
+    function daysInPeriod(p){
+      return [p];
+    }
+    function recentDays(){
+      const arr=[]; const today=new Date();
+      for(let i=0;i<7;i++){ const d=new Date(today); d.setDate(d.getDate()-i); arr.push(localDateStr(d)); }
+      return arr;
+    }
+    function dayLabel(ds){
+      if(ds===localDateStr(new Date())) return "Hoy";
+      const d=new Date(ds+"T12:00:00");
+      return d.toLocaleDateString("es-MX",{weekday:"long",day:"numeric",month:"short"}).replace(/^\w/,c=>c.toUpperCase()).replace(".","");
+    }
+    function branchStats(br,p){
+      const days=daysInPeriod(p);
+      const invs=inventories.filter(i=>{const b=i.branch||(i.data&&i.data.header&&i.data.header.sucursal); const f=(i.data&&i.data.header&&i.data.header.fecha)||i.fecha; return b===br && days.includes(f);});
+      const datesWith=new Set(invs.map(i=>(i.data&&i.data.header&&i.data.header.fecha)||i.fecha));
+      const missingDays=days.filter(d=>!datesWith.has(d)).length;
+      let faltantes=0, sobrantes=0;
+      invs.forEach(inv=>{
+        const data=inv.data||{};
+        const kardex=data.kardex||{};
+        const allPids=new Set([...Object.keys(kardex), ...Object.keys(data.parts||{})]);
+        allPids.forEach(pid=>{
+          try{
+            const dif=typeof difOf==="function"?difOf(data,pid):null;
+            if(dif!==null&&dif!==undefined&&!isNaN(dif)){
+              const prod=PRODUCTS[pid]||{};
+              const isNoContable = prod && (prod.contable===false || prod.type==='no-contable' || (CFG && CFG.noContables && CFG.noContables.includes(pid)));
+              const margin = isNoContable ? -1.0 : 0;
+              if(dif < margin) faltantes++; else if(dif>0) sobrantes++;
+            }
+          }catch(e){}
+        });
+      });
+      const totalProducts = invs.reduce((acc,inv)=>acc+Object.keys((inv.data&&inv.data.kardex)||{}).length,0) || 1;
+      const sinFaltantes = totalProducts - faltantes;
+      const pctSin = Math.round((sinFaltantes/totalProducts)*100);
+      let estado="Perfecto";
+      if(pctSin<50) estado="Requiere revisión";
+      else if(pctSin<=79) estado="Pendiente de revisión";
+      else if(pctSin<=99) estado="Bien";
+      else estado="Perfecto";
+      if(missingDays>0 && estado==="Perfecto") estado="Pendiente de revisión";
+      const detalles=[];
+      if(faltantes>0) detalles.push(estado==="Requiere revisión" && faltantes>=5 ? "hay varios faltantes" : (estado==="Bien" ? "hay algunos faltantes" : "hay faltantes"));
+      if(missingDays>0) detalles.push((missingDays>1?"días":"día")+" sin inventario");
+      // No mostrar Todo en orden
+      const inventarioEstado=invs.length?"Completado":"Pendiente";
+      const kardexEstado=invs.some(inv=>{const k=(inv.data&&inv.data.kardex)||{}; return Object.values(k).some(v=>v!==null&&v!==""&&v!==undefined&&v!==0);})?"Completado":"Pendiente";
+      return {missingDays,faltantes,sobrantes,estado,detalles,total:invs.length,inventarioEstado,kardexEstado};
+    }
+    async function renderResumen(){
+      await syncReviewsLoad();
+      const stats=[];
+      for(const br of branches){
+        try{
+          const {data:cfg}=await sb.from("branch_configs").select("config").eq("branch",br).maybeSingle();
+          if(cfg&&cfg.config){ CFG=cfg.config; compatCfg(); }
+        }catch(e){}
+        stats.push({br, mgr:(window._managers&&window._managers[br])||"—", ...branchStats(br,period)});
+      }
+      const needReview=stats.filter(s=>localStorage.getItem('see-revisado-'+s.br+'-'+period)!=='1').length;
+      let h='<div class="card"><h2 style="margin:0 0 12px">¡Hola, '+esc(displayName)+'!</h2>';
+      h+='<p style="margin:0 0 12px;font-weight:700;color:'+(needReview?'#8E1616':'#2E7D32')+'">'+(needReview?('Hay '+needReview+' sucursal'+(needReview>1?'es':'')+' que debes revisar'):'Todo en orden')+'</p>';
+      h+='<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px;flex-wrap:wrap"><div style="display:flex;gap:6px;width:fit-content;max-width:100%;overflow-x:auto;padding:6px;background:#F5E6CC;border-radius:16px;box-shadow:0 2px 8px rgba(0,0,0,.08)">';
+      recentDays().forEach(ds=>{ h+='<button class="per-btn '+(period===ds?"active":"")+'" data-per="'+ds+'" style="white-space:nowrap">'+esc(dayLabel(ds))+'</button>'; });
+      h+='</div></div>';
+      h+='<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 10px;flex-wrap:wrap"><h3 style="margin:0">Sucursales</h3><div style="display:flex;gap:8px;justify-content:flex-end"><button id="mark-all-rev" style="padding:10px 16px;border:none;border-radius:10px;background:#2E7D32;color:#fff;font-weight:700;cursor:pointer">Marcar todos como revisados</button><button id="mark-all-unrev" style="padding:10px 16px;border:none;border-radius:10px;background:#C62828;color:#fff;font-weight:700;cursor:pointer">Marcar todos como no revisados</button></div></div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,320px));gap:12px">';
+      stats.forEach(s=>{
+        const color=(s.missingDays>0 && s.faltantes===0)?"#9E9E9E":(s.estado==="Perfecto"?"#2E7D32":(s.estado==="Bien"?"#7CB342":(s.estado==="Pendiente de revisión"?"#F9A825":"#C62828")));
+        const revKey='see-revisado-'+s.br+'-'+period; const isRev=localStorage.getItem(revKey)==='1';
+        h+='<div class="inv-card" data-br="'+esc(s.br)+'" data-revkey="'+esc(revKey)+'" style="border-left:6px solid '+color+'"><div style="display:flex;justify-content:space-between;align-items:flex-start"><b>'+esc(s.br)+'</b><label style="cursor:pointer"><input type="checkbox" class="rev-check" data-key="'+esc(revKey)+'" '+(isRev?'checked':'')+' style="width:24px;height:24px;accent-color:#8E1616;cursor:pointer"></label></div><div class="inv-meta">Gerente: '+esc(s.mgr)+'</div><div class="inv-meta">Estado: <b style="color:'+color+'">'+s.estado+(s.detalles&&s.detalles.length&&s.estado!=="Perfecto"?(", "+s.detalles.join(", ")):"")+'</b></div><div class="inv-meta" style="margin-top:10px">Inventario: <b>'+s.inventarioEstado+'</b></div><div class="inv-meta">Kardex: <b>'+s.kardexEstado+'</b></div><div class="inv-meta">'+(s.estado==="Perfecto"?s.detalles.map(esc).join(" · "):"")+'</div><div style="display:flex;justify-content:flex-end;margin-top:12px"><div class="rev-note" style="font-weight:700;font-size:20px;padding:6px 12px;border-radius:8px;color:'+(isRev?'#2E7D32':'#C62828')+'">'+(isRev?'Revisado':'No revisado')+'</div></div></div>';
+      });
+      h+='</div></div>';
+      $("branches").innerHTML=h;
+      $("branches").querySelectorAll(".per-btn").forEach(b=>b.addEventListener("click",()=>{period=b.dataset.per; renderResumen();}));
+      const markAll=(want)=>{
+        $("rev-modal-msg").textContent=want?"¿Marcar todos como revisados?":"¿Marcar todos como no revisados?";
+        $("rev-modal").classList.remove("hidden");
+        $("rev-confirm").onclick=()=>{ branches.forEach(br=>{ const k='see-revisado-'+br+'-'+period; if(want) localStorage.setItem(k,"1"); else localStorage.removeItem(k); syncReviewSet(br,period,want); }); renderResumen(); $("rev-modal").classList.add("hidden"); };
+        $("rev-cancel").onclick=()=>{ $("rev-modal").classList.add("hidden"); };
+      };
+      const bRev=$("mark-all-rev"), bUnrev=$("mark-all-unrev");
+      if(bRev) bRev.addEventListener("click",()=>markAll(true));
+      if(bUnrev) bUnrev.addEventListener("click",()=>markAll(false));
+      $("branches").querySelectorAll(".rev-check").forEach(c=>{ c.addEventListener("click",e=>e.stopPropagation()); c.addEventListener("change",()=>{
+        const want=c.checked; const key=c.dataset.key;
+        $("rev-modal-msg").textContent=want?"¿Marcar como revisado?":"¿Marcar como sin revisar?";
+        $("rev-modal").classList.remove("hidden");
+        $("rev-confirm").onclick=()=>{ if(want) localStorage.setItem(key,"1"); else localStorage.removeItem(key); const fecha=key.slice(-10); const brName=key.slice(13,-11); syncReviewSet(brName,fecha,want); const card=c.closest("[data-br]"); const note=card&&card.querySelector(".rev-note"); if(note){ note.textContent=want?"Revisado":"No revisado"; note.style.color=want?"#2E7D32":"#C62828"; } $("rev-modal").classList.add("hidden"); };
+        $("rev-cancel").onclick=()=>{ c.checked=!want; $("rev-modal").classList.add("hidden"); };
+      }); });
+      $("branches").querySelectorAll("[data-br]").forEach(el=>el.addEventListener("click",e=>{ if(e.target.closest(".rev-check")||e.target.closest("label")) return; const br=el.dataset.br; const inv=inventories.find(i=>{const b=i.branch||(i.data&&i.data.header&&i.data.header.sucursal); const f=(i.data&&i.data.header&&i.data.header.fecha)||i.fecha; return b===br && f===period;}); if(inv){ showDetail(inv.id); } else { activeBranch=br; renderBranches(); } }));
+    }
+    renderResumen();
+  }
+  else if(view==="calendario"){
+    const now=new Date();
+    const minDate=new Date(now.getFullYear(), now.getMonth()-5, 1);
+    let calYear=now.getFullYear(), calMonth=now.getMonth();
+    const byDate={};
+    inventories.forEach(inv=>{const f=(inv.data&&inv.data.header&&inv.data.header.fecha)||inv.fecha; if(!byDate[f])byDate[f]=[]; byDate[f].push(inv);});
+    function colorFor(dateStr){
+      const list=byDate[dateStr]||[];
+      const branchesWith=new Set(list.map(i=>i.branch||(i.data&&i.data.header&&i.data.header.sucursal)||""));
+      const total=branches.length||1;
+      const missing=total-branchesWith.size;
+      if(missing===0) return "#2E7D32";
+      if(missing>=Math.ceil(total/2)) return "#C62828";
+      return "#F9A825";
+    }
+    function renderCal(){
+      const first=new Date(calYear,calMonth,1);
+      const startDay=first.getDay();
+      const daysInMonth=new Date(calYear,calMonth+1,0).getDate();
+      const monthName=first.toLocaleDateString("es-MX",{month:"long",year:"numeric"}).replace(/^\w/,c=>c.toUpperCase());
+      let h='<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><button id="cal-prev" class="btn ghost" style="width:auto;padding:6px 12px;flex:0 0 auto">←</button><b>'+esc(monthName)+'</b><button id="cal-next" class="btn ghost" style="width:auto;padding:6px 12px;flex:0 0 auto">→</button></div>';
+      h+='<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:12px">';
+      ["Do","Lu","Ma","Mi","Ju","Vi","Sá"].forEach(d=>h+='<div><b>'+d+'</b></div>');
+      for(let i=0;i<startDay;i++) h+='<div></div>';
+      const today=new Date(); const todayStr=today.getFullYear()+"-"+String(today.getMonth()+1).padStart(2,"0")+"-"+String(today.getDate()).padStart(2,"0");
+      for(let d=1;d<=daysInMonth;d++){
+        const ds=calYear+"-"+String(calMonth+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");
+        const isFuture = ds > todayStr;
+        const col=colorFor(ds);
+        const has=byDate[ds]&&byDate[ds].length;
+        const bg = isFuture ? '#E8E0D0' : (has ? col : '#BDBDBD');
+        const fg = isFuture ? '#B8AFA0' : (has ? '#fff' : '#424242');
+        h+='<button class="cal-day" data-date="'+ds+'" '+(isFuture?'disabled ':'')+'style="padding:8px 2px;border:none;border-radius:8px;background:'+bg+';color:'+fg+';cursor:'+(isFuture?'not-allowed':'pointer')+';font-weight:700;'+(isFuture?'opacity:0.6':'')+'">'+d+'</button>';
+      }
+      h+='</div><div style="margin-top:8px;font-size:12px;display:flex;gap:12px;flex-wrap:wrap"><span><span style="display:inline-block;width:10px;height:10px;background:#2E7D32;border-radius:3px"></span> Todas</span><span><span style="display:inline-block;width:10px;height:10px;background:#F9A825;border-radius:3px"></span> Falta alguna</span><span><span style="display:inline-block;width:10px;height:10px;background:#C62828;border-radius:3px"></span> Mitad o más sin inventario</span><span><span style="display:inline-block;width:10px;height:10px;background:#BDBDBD;border-radius:3px"></span> Ninguna sucursal</span></div></div>';
+      $("branches").innerHTML='<p style="text-align:center;color:#000;font-weight:600;margin:0 0 14px;font-size:15px">Visualización de inventarios en cada sucursal por día</p><div style="display:flex;gap:20px;flex-wrap:wrap;align-items:stretch;width:100%;justify-content:space-between"><div style="flex:0 0 38%;max-width:480px;min-width:300px">'+h+'</div><div id="cal-list" style="flex:1 1 57%;min-width:320px"><div class="card"><p class="muted">Selecciona un día del calendario</p></div></div></div>';
+      const atMin = (calYear===minDate.getFullYear() && calMonth===minDate.getMonth());
+      const prevBtn=$("cal-prev"); if(prevBtn) prevBtn.disabled=atMin; if(prevBtn) prevBtn.style.opacity=atMin?0.4:1;
+      $("cal-prev").addEventListener("click",()=>{ if(atMin) return; calMonth--; if(calMonth<0){calMonth=11;calYear--;} renderCal();});
+      $("cal-next").addEventListener("click",()=>{calMonth++; if(calMonth>11){calMonth=0;calYear++;} renderCal();});
+      $("branches").querySelectorAll(".cal-day").forEach(btn=>btn.addEventListener("click",()=>{
+        const ds=btn.dataset.date;
+        const list=byDate[ds]||[];
+        let lh='<div class="card"><h3 style="margin-top:0">'+esc(fechaLarga(ds))+'</h3>';
+        if(!list.length) lh+='<p class="muted">Sin inventarios este día</p>';
+        else list.forEach(inv=>{
+          const hdr=(inv.data&&inv.data.header)||{};
+          lh+='<div class="inv-card" data-id="'+esc(inv.id)+'"><b>'+esc(inv.branch||hdr.sucursal||"")+'</b><div class="inv-meta">'+esc(hdr.turno?('Turno '+hdr.turno+' · '):'')+(hdr.hechoPor?('Realizado por '+esc(hdr.hechoPor)):'')+'</div></div>';
+        });
+        lh+='</div>';
+        $("cal-list").innerHTML=lh;
+        $("cal-list").querySelectorAll(".inv-card[data-id]").forEach(el=>el.addEventListener("click",()=>showDetail(el.dataset.id)));
+      }));
+    }
+    renderCal();
+    const todayStr=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0")+"-"+String(now.getDate()).padStart(2,"0");
+    const todayBtn=$("branches").querySelector('.cal-day[data-date="'+todayStr+'"]');
+    if(todayBtn) todayBtn.click();
+  } else if(view==="sucursales"){
+    let h='<div class="card"><h3 style="margin-top:0">Sucursales</h3><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,320px));gap:12px">';
+    branches.forEach(br=>{
+      const count=inventories.filter(i=>i.branch===br).length;
+      const mgr=(window._managers&&window._managers[br])||'—';
+      h+='<div class="inv-card" data-br="'+esc(br)+'" style="background:linear-gradient(135deg,#FFF8F0,#F5E6CC);border-left:6px solid #8E1616;padding:18px 20px;border-radius:14px;box-shadow:0 4px 12px rgba(142,22,22,.12);cursor:pointer;transition:transform .2s ease,box-shadow .2s ease"><b style="font-size:18px;color:#8E1616">'+esc(br)+'</b><div class="inv-meta" style="font-size:14px;margin-top:6px;color:#5D4037">Gerente: '+esc(mgr)+'</div><div style="margin-top:8px;font-size:12px;color:#8E1616;font-weight:600">Ver inventarios →</div></div>';
+    });
+    h+='</div></div>';
+    $("branches").innerHTML=h;
+    $("branches").querySelectorAll("[data-br]").forEach(el=>el.addEventListener("click",()=>{
+      activeBranch=el.dataset.br;
+      history.pushState({branch:activeBranch},"");
+      renderBranches();
+    }));
+    window.addEventListener("popstate",(e)=>{ if(e.state && e.state.branch){ activeBranch=e.state.branch; renderBranches(); } });
+  }
+}));
+$("btn-login").addEventListener("click",doLogin);
+$("pass").addEventListener("keydown",e=>{if(e.key==="Enter")doLogin();});
+$("btn-logout").addEventListener("click",async()=>{await sb.auth.signOut();location.reload();});
+boot();
+
+
+const DEFAULT_CFG={
+  "caja-familiar-qp": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": "3",
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "caja-chica": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "tortilla-familiar": {
+    "group": "contable",
+    "inPackage": true,
+    "qtyPerPackage": 3,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null,
+    "qtyPerPackageEsp": 2
+  },
+  "tortilla-chica": {
+    "group": "contable",
+    "inPackage": true,
+    "qtyPerPackage": 2,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null,
+    "qtyPerPackageEsp": 2
+  },
+  "tortilla-canelo": {
+    "group": "contable",
+    "inPackage": true,
+    "qtyPerPackage": 1,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "tortilla-sarten": {
+    "group": "contable",
+    "inPackage": true,
+    "qtyPerPackage": 1,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null,
+    "qtyPerPackageEsp": 1
+  },
+  "adobada-cocida": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": "0.400",
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": 0,
+    "bagTypes": [
+      {
+        "name": "",
+        "size": 0.4
+      }
+    ]
+  },
+  "boneless": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "qtyPerPackageEsp": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "cajeta": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": "1",
+    "envUnit": "kg",
+    "useTare": true,
+    "tareWeight": "0.06",
+    "bagTypes": [
+      {
+        "name": "",
+        "size": 1
+      }
+    ]
+  },
+  "cebolla-morada": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": "0",
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null,
+    "bagTypes": []
+  },
+  "chorizo-cocido": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": "0.500",
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null,
+    "bagTypes": [
+      {
+        "name": "",
+        "size": 0.5
+      }
+    ]
+  },
+  "glaseado": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": "0.500",
+    "envUnit": "kg",
+    "useTare": true,
+    "tareWeight": "0.06",
+    "bagTypes": [
+      {
+        "name": "",
+        "size": 0.5
+      }
+    ]
+  },
+  "goma-pasta": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": "0",
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null,
+    "bagTypes": []
+  },
+  "jalapeno": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": "1.75",
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null,
+    "bagTypes": [
+      {
+        "name": "",
+        "size": 1.75
+      }
+    ]
+  },
+  "jamon": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": "0.8",
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null,
+    "bagTypes": [
+      {
+        "name": "",
+        "size": 0.8
+      }
+    ]
+  },
+  "mantequilla": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": ".5",
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null,
+    "bagTypes": [
+      {
+        "name": "",
+        "size": 0.5
+      }
+    ]
+  },
+  "pasta-pizza": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": "3",
+    "envUnit": "kg",
+    "useTare": true,
+    "tareWeight": "0.54",
+    "bagTypes": [
+      {
+        "name": "",
+        "size": 3
+      }
+    ]
+  },
+  "pepperoni": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": "5.67",
+    "envUnit": "kg",
+    "useTare": true,
+    "tareWeight": "0.42",
+    "bagTypes": [
+      {
+        "name": "",
+        "size": 5.67
+      }
+    ]
+  },
+  "pina": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": "1.5",
+    "envUnit": "kg",
+    "useTare": true,
+    "tareWeight": "0.34",
+    "bagTypes": [
+      {
+        "name": "",
+        "size": 1.5
+      }
+    ]
+  },
+  "queso": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": true,
+    "tareWeight": ".90",
+    "bagTypes": [
+      {
+        "name": "Genérico ",
+        "size": "4.5"
+      },
+      {
+        "name": "Normal",
+        "size": "2.26"
+      }
+    ]
+  },
+  "queso-crema": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": true,
+    "tareWeight": ".025",
+    "bagTypes": [
+      {
+        "name": "",
+        "size": ".25"
+      }
+    ]
+  },
+  "salchicha-italiana": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null,
+    "bagTypes": [
+      {
+        "name": "",
+        "size": ".5"
+      }
+    ]
+  },
+  "salchicha-polaca": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null,
+    "bagTypes": [
+      {
+        "name": "",
+        "size": ".3"
+      }
+    ]
+  },
+  "tocino": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null,
+    "bagTypes": [
+      {
+        "name": "",
+        "size": ".6"
+      }
+    ]
+  },
+  "salsa-habanera-sobre": {
+    "group": "contable",
+    "inPackage": true,
+    "qtyPerPackage": 500,
+    "weighBag": true,
+    "weightPerPiece": 0.009,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "salsa-tradicional-sobre": {
+    "group": "contable",
+    "inPackage": true,
+    "qtyPerPackage": 500,
+    "weighBag": true,
+    "weightPerPiece": 0.009,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "salsa-catsup-botella": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "salsa-habanera-botella": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "salsa-tradicional-botella": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "aderezo-ranch": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": true,
+    "tareWeight": ".16",
+    "bagTypes": []
+  },
+  "aderezo-chipotle": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": true,
+    "tareWeight": ".16",
+    "bagTypes": []
+  },
+  "salsa-mango-habanero": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": true,
+    "tareWeight": "0.065",
+    "bagTypes": [
+      {
+        "name": "",
+        "size": ".57"
+      }
+    ]
+  },
+  "salsa-buffalo": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": true,
+    "tareWeight": "0.055",
+    "bagTypes": [
+      {
+        "name": "",
+        "size": ".414"
+      }
+    ]
+  },
+  "salsa-bbq": {
+    "group": "nocontable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": true,
+    "tareWeight": "0.055",
+    "bagTypes": [
+      {
+        "name": "",
+        "size": ".414"
+      }
+    ]
+  },
+  "pepsi-400": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "pepsi-600": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "sevenup-600": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "manzana-600": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "lipton-600": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "epura-jugo-330": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "epura-agua-1l": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "pepsi-2l": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "sevenup-2l": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "manzana-2l": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "domo-negro": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "tenedor": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "contenedor-2oz": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "tapa-contenedor-2oz": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "vaso-animado": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "vaso-regular": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "popote": {
+    "group": "contable",
+    "inPackage": false,
+    "qtyPerPackage": null,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  },
+  "tapa-domo": {
+    "group": "contable",
+    "inPackage": true,
+    "qtyPerPackage": 1,
+    "envSize": null,
+    "envUnit": "kg",
+    "useTare": false,
+    "tareWeight": null
+  }
+};
+
+function defaultCfg(){ const c=JSON.parse(JSON.stringify(DEFAULT_CFG)); c.recipes=JSON.parse(JSON.stringify(DEFAULT_RECIPES)); return c; }
+
+const FLAVORS=[
+ {code:"C",name:"Sin quesear"},
+ {code:"Q",name:"Queso"},
+ {code:"PP",name:"Peperonni"},
+ {code:"H",name:"Hawaiana"},
+ {code:"Sup",name:"Suprema"},
+ {code:"3C",name:"3 carnes"},
+ {code:"P/H",name:"Peperonni/Hawaiana"},
+ {code:"P/S",name:"Peperonni/Suprema"},
+ {code:"P/M",name:"Peperonni/Mexicana"},
+ {code:"Pas",name:"Pastor"},
+ {code:"Jam",name:"Jamón"},
+ {code:"Mex",name:"Mexicana"},
+ {code:"Cub",name:"Cubana"}
+];
+
+const TORTILLA_PER_BOX_PLAIN={"tortilla-familiar":3,"tortilla-chica":2,"tortilla-canelo":1,"tortilla-sarten":1};
+
+const TORTILLA_PER_BOX_ESP={"tortilla-familiar":2,"tortilla-chica":2,"tortilla-canelo":1,"tortilla-sarten":1};
+
+const EXPLOSION_PRODUCTS={queso:"queso","pasta-pizza":"pasta",pepperoni:"pepperoni"};
+
+const RECIPES=[
+ {key:"familiar-queso",tortilla:"tortilla-familiar",code:"Q",label:"Queso Familiar",fields:["pasta","queso"]},
+ {key:"familiar-pepperoni",tortilla:"tortilla-familiar",code:"PP",label:"Peperonni Familiar",fields:["pasta","pepperoni","queso"]},
+ {key:"chica-queso",tortilla:"tortilla-chica",code:"Q",label:"Queso Chica",fields:["pasta","queso"]},
+ {key:"chica-pepperoni",tortilla:"tortilla-chica",code:"PP",label:"Peperonni Chica",fields:["pasta","pepperoni","queso"]}
+];
+
+const RECIPE_FIELDS={pasta:"Pasta p/ Pizza",pepperoni:"Pepperoni",queso:"Queso"};
+
+const DEFAULT_RECIPES={
+ "familiar-queso":{pasta:0.115,queso:0.2},
+ "familiar-pepperoni":{pasta:0.115,pepperoni:0.057,queso:0.2},
+ "chica-queso":{pasta:0.045,queso:0.07},
+ "chica-pepperoni":{pasta:0.045,pepperoni:0.0228,queso:0.07}
+};
+let CFG=defaultCfg();
+const S={get cfg(){return CFG;}, set cfg(v){CFG=v;}};
+
+async function syncReviewsLoad(){
+  try{
+    const {data:{user}}=await sb.auth.getUser(); if(!user) return;
+    const {data,error}=await sb.from("supervisor_reviews").select("branch,fecha,revisado").eq("supervisor_id",user.id);
+    if(error||!data) return;
+    data.forEach(r=>{ try{ localStorage.setItem('see-revisado-'+r.branch+'-'+r.fecha, r.revisado?'1':'0'); }catch(e){} });
+  }catch(e){}
+}
+async function syncReviewSet(branch,fecha,revisado){
+  try{
+    const {data:{user}}=await sb.auth.getUser(); if(!user){ console.warn("syncReviewSet: sin usuario"); return; }
+    if(revisado){
+      const {error}=await sb.from("supervisor_reviews").upsert({branch,fecha,revisado:true,supervisor_id:user.id,updated_at:new Date().toISOString()},{onConflict:"branch,fecha,supervisor_id"});
+      if(error){ console.error("syncReviewSet error",error); toast("Error guardando revisión: "+error.message); }
+    }else{
+      const {error}=await sb.from("supervisor_reviews").delete().eq("branch",branch).eq("fecha",fecha).eq("supervisor_id",user.id);
+      if(error){ console.error("syncReviewSet delete error",error); toast("Error borrando revisión: "+error.message); }
+    }
+  }catch(e){ console.error("syncReviewSet catch",e); toast("Error guardando revisión: "+e.message); }
+}
+
+
+function compatCfg(){
+  PRODUCTS.forEach(p=>{
+    if(p.sec==="TORTILLAS"&&p.id!=="tortilla-canelo"&&CFG[p.id]&&CFG[p.id].inPackage&&CFG[p.id].qtyPerPackageEsp==null) CFG[p.id].qtyPerPackageEsp=TORTILLA_PER_BOX_ESP[p.id];
+  });
+  if(CFG["tortilla-canelo"]) delete CFG["tortilla-canelo"].qtyPerPackageEsp;
+  PRODUCTS.forEach(p=>{
+    const c=CFG[p.id];
+    if(c&&c.group==="nocontable"&&!Array.isArray(c.bagTypes)){
+      c.bagTypes=num(c.envSize)>0?[{name:"",size:num(c.envSize)}]:[];
+    }
+  });
+  if(CFG["tortilla-chica"]&&num(CFG["tortilla-chica"].qtyPerPackage)===3) CFG["tortilla-chica"].qtyPerPackage=2;
+  ["salsa-habanera-sobre","salsa-tradicional-sobre"].forEach(id=>{
+    const c=CFG[id];
+    if(c&&c.group==="contable"&&!c.weighBag){
+      c.inPackage=true; c.qtyPerPackage=500; c.weighBag=true; c.weightPerPiece=0.009;
+    }
+    if(c&&c.weighBag){
+      if(!c.inPackage) c.inPackage=true;
+      if(num(c.weightPerPiece)<=0) c.weightPerPiece=0.009;
+    }
+  });
+  if(!CFG.recipes||typeof CFG.recipes!=="object") CFG.recipes=JSON.parse(JSON.stringify(DEFAULT_RECIPES));
+}
+
+function num(v){const n=parseFloat(v);return isNaN(n)?0:n;}
+
+function fmt(n){if(!isFinite(n))n=0;const r=Math.round(n*1000)/1000;return String(r);}
+
+function flavorCellValue(rec,pid,code){
+  const stored=rec.flavors&&rec.flavors[pid]?rec.flavors[pid][code]:undefined;
+  const hasFl=partHasFlavors(rec,pid,1)||partHasFlavors(rec,pid,2);
+  if(pid==="tortilla-canelo"&&!hasFl){
+    const tot=invTotal(rec,pid);
+    if(tot!==0) return code==="C"?tot:0;
+    return stored==null||stored===""?0:stored;
+  }
+  return hasFl?flavorTotal(rec,pid,code):(stored==null||stored===""?0:stored);
+}
+
+function flavorPartTotal(rec,pid,part,code){
+  if(!rec) return 0;
+  const d=(rec.parts[String(part)]&&rec.parts[String(part)][pid])||{};
+  const fl=(d.flavors&&d.flavors[code])||{};
+  return num(fl.cajas)*tortillaPerBox(pid,code)+num(fl.sueltas);
+}
+
+function flavorTotal(rec,pid,code){ return flavorPartTotal(rec,pid,1,code)+flavorPartTotal(rec,pid,2,code); }
+
+function boxesFlavorPart(rec,pid,part,code){
+  if(!rec) return 0;
+  const d=(rec.parts[String(part)]&&rec.parts[String(part)][pid])||{};
+  if(!partHasFlavors(rec,pid,part)) return 0;
+  const fl=(d.flavors&&d.flavors[code])||{};
+  return num(fl.cajas);
+}
+
+function partialFlavorPart(rec,pid,part,code){
+  if(!rec) return 0;
+  const d=(rec.parts[String(part)]&&rec.parts[String(part)][pid])||{};
+  if(!partHasFlavors(rec,pid,part)) return 0;
+  const fl=(d.flavors&&d.flavors[code])||{};
+  return num(fl.sueltas)>0?1:0;
+}
+
+function boxesOfTypePart(rec,pid,part){
+  if(!rec) return 0;
+  const d=(rec.parts[String(part)]&&rec.parts[String(part)][pid])||{};
+  if(partHasFlavors(rec,pid,part)){
+    const fl=d.flavors||{};
+    return FLAVORS.reduce((a,f)=>{
+      const x=fl[f.code]||{};
+      return a+num(x.cajas)+(num(x.sueltas)>0?1:0);
+    },0);
+  }
+  // Compatibilidad con borradores de v1 (conteo general por cajas)
+  return num(d.cajas)+(num(d.sueltas)>0?1:0);
+}
+
+function partialsOfTypePart(rec,pid,part){
+  if(!rec) return 0;
+  const d=(rec.parts[String(part)]&&rec.parts[String(part)][pid])||{};
+  if(partHasFlavors(rec,pid,part)){
+    const fl=d.flavors||{};
+    return FLAVORS.reduce((a,f)=>a+((fl[f.code]&&num(fl[f.code].sueltas)>0)?1:0),0);
+  }
+  return num(d.sueltas)>0?1:0;
+}
+
+function cajasFamiliarTotal(rec){
+  return [1,2].reduce((a,part)=>a+boxesOfTypePart(rec,"tortilla-familiar",part)+boxesOfTypePart(rec,"tortilla-sarten",part),0)+vaciasTotal(rec,"caja-familiar-qp");
+}
+
+function cajasChicaTotal(rec){
+  return [1,2].reduce((a,part)=>a+boxesOfTypePart(rec,"tortilla-chica",part)+boxesOfTypePart(rec,"tortilla-canelo",part),0)+vaciasTotal(rec,"caja-chica");
+}
+
+function vaciasPart(rec,pid,part){ if(!rec) return 0; const d=(rec.parts[String(part)]&&rec.parts[String(part)][pid])||{}; return num(d.vacias); }
+function vaciasTotal(rec,pid){
+  return vaciasPart(rec,pid,1)+vaciasPart(rec,pid,2);
+}
+
+function partTotal(rec,pid,part){
+  if(!rec) return 0;
+  const d=(rec.parts[String(part)]&&rec.parts[String(part)][pid])||{};
+  if(pid==="caja-familiar-qp") return boxesOfTypePart(rec,"tortilla-familiar",part)+boxesOfTypePart(rec,"tortilla-sarten",part)+num(d.vacias);
+  if(pid==="caja-chica") return boxesOfTypePart(rec,"tortilla-chica",part)+boxesOfTypePart(rec,"tortilla-canelo",part)+num(d.vacias);
+  const cfg=S.cfg[pid]; if(!cfg) return 0;
+  const p=PRODUCTS.find(x=>x.id===pid);
+  // Tortillas: si el registro trae conteo por especialidades (historial
+  // anterior, incluido el canelo) se suman las especialidades; si no, se
+  // usa el conteo general por cajas (borradores v1 y el canelo simple).
+  if(p&&p.sec==="TORTILLAS"&&cfg.group==="contable"&&cfg.inPackage){
+    if(partHasFlavors(rec,pid,part)) return FLAVORS.reduce((a,f)=>a+flavorPartTotal(rec,pid,part,f.code),0);
+    // Compatibilidad con borradores/historial de v1 (conteo general por cajas)
+    return num(d.cajas)*num(cfg.qtyPerPackage)+num(d.sueltas);
+  }
+  if(cfg.group==="contable"){
+    // Pesar bolsa: cajas completas (cada caja = qtyPerPackage piezas, sin
+    // pesar) + peso del paquete suelto / peso por pieza, redondeado a
+    // piezas enteras. Ej. salsas sobre: caja de 500 sobres, sobre de 0.009 kg.
+    if(cfg.inPackage&&cfg.weighBag){
+      const wpp=num(cfg.weightPerPiece)>0?num(cfg.weightPerPiece):0.009;
+      return num(d.cajas)*num(cfg.qtyPerPackage)+Math.round(num(d.pesoBolsa)/wpp);
+    }
+    if(cfg.inPackage) return num(d.cajas)*num(cfg.qtyPerPackage)+num(d.sueltas);
+    return num(d.piezas);
+  }
+  let t=0;
+  // Bolsas: suma por tipo (bolsas_i × peso_i). Compat con borradores viejos:
+  // el campo "envases" valía como bolsas del primer tipo de bolsa.
+  const types=bagTypesOf(cfg);
+  const bolsas=Array.isArray(d.bolsas)?d.bolsas:null;
+  if(bolsas) types.forEach((ty,i)=>{ t+=num(bolsas[i])*num(ty.size); });
+  else if(num(d.envases)>0) t+=num(d.envases)*(types.length?num(types[0].size):num(cfg.envSize));
+  t+=num(d.sueltos);
+  // La báscula con recipiente solo se pesa en cocina (parte 2): en el cuarto
+  // frío el producto está en bolsas cerradas. Un valor viejo de báscula en
+  // cuarto frío se ignora.
+  if(Number(part)===2 && cfg.useTare && d.bascula!=null && d.bascula!=="") t+=Math.max(0,num(d.bascula)-num(cfg.tareWeight));
+  return t;
+}
+
+function invTotal(rec,pid){
+  let t=partTotal(rec,pid,1)+partTotal(rec,pid,2);
+  const exKey=EXPLOSION_PRODUCTS[pid];
+  if(exKey) t+=num(explosionOf(rec)[exKey]);
+  t+=num(rec.devmer&&rec.devmer[pid]);
+  return t;
+}
+
+function difOf(rec,pid){ return invTotal(rec,pid)-num(rec.kardex?rec.kardex[pid]:0); }
+
+function recipesOf(){
+  const r=S.cfg.recipes;
+  if(!r||typeof r!=="object") return JSON.parse(JSON.stringify(DEFAULT_RECIPES));
+  const out={};
+  RECIPES.forEach(def=>{
+    const base=DEFAULT_RECIPES[def.key];
+    const q=(r[def.key]&&typeof r[def.key]==="object")?r[def.key]:{};
+    out[def.key]={};
+    def.fields.forEach(f=>{
+      const v=q[f];
+      out[def.key][f]=(v!=null&&v!==""&&isFinite(num(v))&&num(v)>=0)?num(v):base[f];
+    });
+  });
+  return out;
+}
+
+function explosionTotals(rec){
+  const r=recipesOf();
+  let pasta=0,queso=0,pepperoni=0;
+  RECIPES.forEach(def=>{
+    const n=flavorTotal(rec,def.tortilla,def.code);
+    const q=r[def.key]||{};
+    pasta+=n*num(q.pasta); queso+=n*num(q.queso); pepperoni+=n*num(q.pepperoni);
+  });
+  const rd=v=>Math.round(v*1000)/1000;
+  return {pasta:rd(pasta),queso:rd(queso),pepperoni:rd(pepperoni)};
+}
+
+function explosionOf(rec){
+  if(rec&&rec.explosion&&rec.explosion.confirmed){
+    return {pasta:num(rec.explosion.pasta),queso:num(rec.explosion.queso),pepperoni:num(rec.explosion.pepperoni)};
+  }
+  return explosionTotals(rec);
+}
+
+function printCols(widths){
+  return "<colgroup>"+widths.map(w=>'<col style="width:'+w+'%">').join("")+"</colgroup>";
+}
+
+function bagTypesOf(cfg){
+  if(cfg&&Array.isArray(cfg.bagTypes)) return cfg.bagTypes;
+  if(cfg&&num(cfg.envSize)>0) return [{name:"",size:num(cfg.envSize)}];
+  return [];
+}
+
+function partHasFlavors(rec,pid,part){
+  if(!rec) return false;
+  const d=rec.parts&&rec.parts[String(part)]&&rec.parts[String(part)][pid];
+  if(!d||!d.flavors) return false;
+  return FLAVORS.some(f=>{const x=d.flavors[f.code];return x&&(num(x.cajas)!==0||num(x.sueltas)!==0);});
+}
+
+function tortillaPerBox(pid,code){
+  const cfg=S.cfg[pid]; if(!cfg) return 0;
+  return code==="C"?num(cfg.qtyPerPackage):num(cfg.qtyPerPackageEsp);
+}
+
+function resumenHtml(rec){
+  const line=(label,val,hl,strong)=>{
+    return '<div class="resumen-line'+(hl?' hl':'')+'"><span>'+esc(label)+'</span><span class="resumen-val">'+((strong||hl)?'<b>'+esc(val)+'</b>':esc(val))+'</span></div>';
+  };
+  const dmOf=(pid)=>{ const v=rec.devmer&&rec.devmer[pid]!=null?rec.devmer[pid]:""; return v===""?"0":fmt(num(v)); };
+  const kardOf=(pid)=>{ const k=num(rec.kardex&&rec.kardex[pid]); return k===0?"0":fmt(k); };
+  let h="";
+  SECTIONS.forEach(sec=>{
+    h+='<h3 class="sec" data-resumen-sec="'+sec+'">'+sec+'</h3>';
+    PRODUCTS.filter(p=>p.sec===sec).forEach(p=>{
+      const _t=(rec._totals&&rec._totals[p.id])||null;
+      const inv=_t?_t.inv:invTotal(rec,p.id);
+      h+='<div class="prod resumen-prod" data-row="'+p.id+'" data-name="'+esc(p.name)+'"><div class="prod-head"><span><b>'+esc(p.name)+'</b> <span class="um">'+esc(p.um)+'</span></span></div><div class="resumen-lines">';
+      if(sec==="CAJAS"){
+        const vac=vaciasTotal(rec,p.id);
+        const conTort=(p.id==="caja-familiar-qp"?cajasFamiliarTotal(rec):cajasChicaTotal(rec))-vac;
+        h+=line("Vacías",fmt(vac));
+        h+=line("Con tortillas",fmt(conTort));
+      }
+      if(sec==="TORTILLAS"){
+        FLAVORS.forEach(f=>{
+          h+=line(f.code+" · "+f.name,fmt(num(flavorCellValue(rec,p.id,f.code))));
+        });
+      }
+      if(sec!=="CAJAS"&&sec!=="TORTILLAS"){
+        h+=line("Cuarto frío",fmt(_t?_t.cf:partTotal(rec,p.id,1)));
+        h+=line("Cocina",fmt(_t?_t.cocina:partTotal(rec,p.id,2)));
+        const exKey=EXPLOSION_PRODUCTS[p.id];
+        if(exKey) h+=line("Explosión",fmt(num(explosionOf(rec)[exKey])));
+      }
+      h+=line("Devolución/Merma",dmOf(p.id));
+      h+=line("Inventario",fmt(inv),true);
+      h+=line("Kardex",kardOf(p.id),true);
+      h+=line("DIF",fmt(_t?_t.dif:difOf(rec,p.id)),true,true);
+      h+='</div></div>';
+    });
+  });
+  return h;
+}
+
+function printSheetHtml(rec){
+  const hdr=rec.header||{};
+  // En el PDF las casillas con valor 0 van vacías (como las deja la gerenta
+  // en el papel). z() aplica esa regla a cualquier número.
+  const z=(v)=>{const s=fmt(v);return s==="0"?"":s;};
+  const kOf=(pid)=>z(num(rec.kardex&&rec.kardex[pid]));
+  const flVal=(pid,code)=>z(num(flavorCellValue(rec,pid,code)));
+  /* Desglose de cajas como lo escribe la gerenta en el papel: las cajas del
+     tipo principal por especialidad en su columna; el total del tipo que se
+     empaca en ese tamaño va en una columna fija — el canelo en P/H —; la
+     caja parcial se escribe junto a las enteras de su especialidad ("8-1").
+     El desglose usa las primeras 12 especialidades (sin Cub): la casilla
+     de Cub queda vacía y las casillas de vacías, INV, KARDEX y DIF van
+     UNA CASILLA A LA DERECHA de donde estaban antes, alineadas con la
+     rejilla de TORTILLAS (vacías en DEV, INV en INV, KARDEX en KARDEX y
+     DIF en la última casilla). El total de sartén ya no se muestra como
+     casilla en Cub, pero SIGUE sumando al INV (cajasFamiliarTotal lo
+     cuenta); el total de canelo sigue en P/H. En CAJAS, las cajas vacías
+     contadas van en la columna DEV (en blanco si son 0); la DIF se
+     escribe en el PDF (INV − KARDEX, incluso si es 0) y la DEV de
+     tortillas y la T de DIF/T van en blanco (se llenan a mano en el
+     papel). La Dev/Mer de las cajas no se imprime en el PDF (para que la
+     DIF quede en la última casilla); en las demás secciones Dev/Mer SÍ
+     se muestra cuando hay devolución (en blanco si es 0). */
+  const cajaCells=(mainPid,extraPid,extraIdx,flavs)=>{
+    const list=flavs||FLAVORS;
+    return list.map((f,i)=>{
+      let boxes=[1,2].reduce((a,part)=>a+boxesFlavorPart(rec,mainPid,part,f.code),0);
+      let partials=[1,2].reduce((a,part)=>a+partialFlavorPart(rec,mainPid,part,f.code),0);
+      if(i===extraIdx){
+        const extraFull=[1,2].reduce((a,part)=>a+boxesOfTypePart(rec,extraPid,part)-partialsOfTypePart(rec,extraPid,part),0);
+        const extraPart=[1,2].reduce((a,part)=>a+partialsOfTypePart(rec,extraPid,part),0);
+        boxes+=extraFull; partials+=extraPart;
+      }
+      if(boxes===0&&partials===0) return '<td class="num"></td>';
+      return '<td class="num">'+(partials>0?boxes+"-"+partials:boxes)+'</td>';
+    }).join("");
+  };
+  const wT=[23,7].concat(Array(13).fill(3.31)).concat([5,7,8,7]);
+  // INGREDIENTES se queda como en la hoja original (casilla de parciales
+  // ancha con cuarto frío, cocina y explosión).
+  const wI=[23,7,40,8,7.5,8,6.5];
+  // SALSAS/ADEREZOS/REFRESCOS/DESECHABLES: 7 columnas en total
+  // (PRODUCTO, UM, parciales, Dev/Mer, INV, KARDEX, DIF). La casilla de
+  // parciales (cuarto frío y cocina) va un poco más ancha para que quepan
+  // bien los datos; Dev/Mer, INV, KARDEX y DIF miden igual entre sí.
+  const wP=[34,8,14,11,11,11,11];
+  let h='<div class="psheet">';
+  // Encabezado
+  h+='<table class="phead"><tr>'
+    +'<td style="width:38%"><b>SUCURSAL:</b> '+esc(hdr.sucursal||"")+'</td>'
+    +'<td style="width:38%"><b>TURNO:</b> '+esc(hdr.turno||"")+'</td>'
+    +'<td class="plogo" rowspan="2"><svg width="58" height="46" viewBox="0 0 100 78" xmlns="http://www.w3.org/2000/svg"><polygon points="3,3 97,3 50,75" fill="none" stroke="#000" stroke-width="2"/><text x="50" y="20" text-anchor="middle" font-size="10" font-weight="bold" font-family="Arial,sans-serif">FANATICOS</text><text x="50" y="33" text-anchor="middle" font-size="8" font-family="Arial,sans-serif">DE LA</text><text x="50" y="50" text-anchor="middle" font-size="12" font-weight="bold" font-family="Arial,sans-serif">PIZZA</text></svg><div class="pupd">Actualizado Junio 2025 Op</div></td></tr>'
+    +'<tr><td><b>FECHA:</b> '+esc(hdr.fecha||"")+'</td><td><b>HORA:</b> '+esc(hdr.hora||"")+'</td></tr></table>';
+  // CAJAS: misma rejilla que TORTILLAS (19 columnas): desglose de 12
+  // especialidades (sin Cub, esa casilla queda vacía), vacías en DEV,
+  // INV en INV, KARDEX en KARDEX y DIF en la última casilla.
+  h+='<table class="ptable">'+printCols(wT)
+    +'<tr><th>PRODUCTOS</th><th>UM</th>'+("<th></th>").repeat(17)+'</tr>'
+    +'<tr class="band"><th>CAJAS</th><th>UM</th>'+("<th></th>").repeat(17)+'</tr>';
+  PRODUCTS.filter(p=>p.sec==="CAJAS").forEach(p=>{
+    const cells=p.id==="caja-familiar-qp"?cajaCells("tortilla-familiar","tortilla-sarten",12,FLAVORS.slice(0,12)):cajaCells("tortilla-chica","tortilla-canelo",6,FLAVORS.slice(0,12));
+    h+='<tr><td class="pn">'+esc(p.name)+'</td><td class="um">'+esc(p.um)+'</td>'+cells+'<td class="num"></td><td class="num">'+z(vaciasTotal(rec,p.id))+'</td><td class="num">'+z(invTotal(rec,p.id))+'</td><td class="num">'+kOf(p.id)+'</td><td class="num">'+fmt(difOf(rec,p.id))+'</td></tr>';
+  });
+  h+='</table>';
+  // TORTILLAS
+  h+='<table class="ptable">'+printCols(wT)
+    +'<tr class="band"><th>TORTILLAS</th><th>UM</th>'+FLAVORS.map(f=>"<th>"+f.code+"</th>").join("")+'<th>DEV</th><th>INV</th><th>KARDEX</th><th>DIF</th></tr>';
+  PRODUCTS.filter(p=>p.sec==="TORTILLAS").forEach(p=>{
+    // La casilla DEV lleva la Dev/Mer de la tortilla (la DEV manual de
+    // tortillas no se imprime: se llena a mano en el papel).
+    h+='<tr><td class="pn">'+esc(p.name)+'</td><td class="um">'+esc(p.um)+'</td>'
+      +FLAVORS.map(f=>'<td class="num">'+flVal(p.id,f.code)+'</td>').join("")
+      +'<td class="num">'+z(num(rec.devmer&&rec.devmer[p.id]))+'</td><td class="num"><b>'+z(invTotal(rec,p.id))+'</b></td><td class="num">'+kOf(p.id)+'</td><td class="num">'+fmt(difOf(rec,p.id))+'</td></tr>';
+  });
+  h+='</table>';
+  // INGREDIENTES
+  h+='<table class="ptable">'+printCols(wI)
+    +'<tr class="band"><th>INGREDIENTES</th><th>UM</th><th></th><th>Dev/Mer</th><th>INV.</th><th>KARDEX</th><th>DIF/ T</th></tr>';
+  PRODUCTS.filter(p=>p.sec==="INGREDIENTES").forEach(p=>{
+    const inv=invTotal(rec,p.id);
+    // Tercer tercio: la explosión (solo Queso, Pasta p/ Pizza y
+    // Pepperoni). En esos tres renglones el total se muestra AUNQUE sea 0
+    // (se lee "0"): es la única excepción a la regla de ceros vacíos del
+    // PDF. En los demás renglones el tercer tercio queda vacío.
+    const exKey=EXPLOSION_PRODUCTS[p.id];
+    const exVal=exKey?num(explosionOf(rec)[exKey]):0;
+    h+='<tr><td class="pn">'+esc(p.name)+'</td><td class="um">'+esc(p.um)+'</td>'
+      +'<td><span style="display:inline-block;width:33%;text-align:center">'+z(partTotal(rec,p.id,1))+'</span><span style="display:inline-block;width:33%;text-align:center">'+z(partTotal(rec,p.id,2))+'</span><span style="display:inline-block;width:33%;text-align:center">'+(exKey?fmt(exVal):"")+'</span></td>'
+      +'<td class="num">'+z(num(rec.devmer&&rec.devmer[p.id]))+'</td><td class="num"><b>'+z(inv)+'</b></td><td class="num">'+kOf(p.id)+'</td><td class="num">'+fmt(difOf(rec,p.id))+'</td></tr>';
+  });
+  h+='</table>';
+  // SALSAS + ADEREZOS y REFRESCOS + DESECHABLES, lado a lado
+  function pairTable(sec,title,invLabel,kardLabel){
+    let t='<table class="ptable">'+printCols(wP)
+      +'<tr class="band"><th>'+title+'</th><th>UM</th><th></th><th>Dev/Mer</th><th>'+invLabel+'</th><th>'+kardLabel+'</th><th>DIF</th></tr>';
+    PRODUCTS.filter(p=>p.sec===sec).forEach(p=>{
+      t+='<tr><td class="pn">'+esc(p.name)+'</td><td class="um">'+esc(p.um)+'</td><td class="pp"><span class="ppf"><span>'+z(partTotal(rec,p.id,1))+'</span><span>'+z(partTotal(rec,p.id,2))+'</span></span></td><td class="num">'+z(num(rec.devmer&&rec.devmer[p.id]))+'</td><td class="num"><b>'+z(invTotal(rec,p.id))+'</b></td><td class="num">'+kOf(p.id)+'</td><td class="num">'+fmt(difOf(rec,p.id))+'</td></tr>';
+    });
+    return t+'</table>';
+  }
+  h+='<table class="ppair"><tr><td>'+pairTable("SALSAS","SALSAS","INV","KARD")+'</td><td>'+pairTable("ADEREZOS","ADEREZOS","INV.","KARDEX")+'</td></tr></table>';
+  h+='<table class="ppair"><tr><td>'+pairTable("REFRESCOS","REFRESCOS","INV","KARD")+'</td><td>'+pairTable("DESECHABLES","DESECHABLES","INV","KARDEX")+'</td></tr></table>';
+  // Firmas
+  h+='<table class="psigns"><tr>'
+    +'<td><div class="ln"></div><div class="lb">Firma del Gerente</div></td>'
+    +'<td><div class="ln"></div><div class="lb">Firma del Cajero</div></td>'
+    +'<td><div class="ln"></div><div class="lb">Firma del Gerente de zona / Auditor</div></td>'
+    +'</tr></table>';
+  return h+'</div>';
+}
+
+function renderPrintSheet(rec){
+  const el=document.getElementById("printSheet");
+  if(el) el.innerHTML=rec?printSheetHtml(rec):"";
+}
+
+</script>
+<div id="rev-modal" class="hidden" style="position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;z-index:9999"><div style="background:#fff;padding:24px;border-radius:16px;max-width:320px;width:90%"><h3 style="margin:0 0 12px;color:#8E1616">Confirmar</h3><p id="rev-modal-msg" style="margin:0 0 16px"></p><div style="display:flex;gap:8px;justify-content:flex-end"><button id="rev-cancel" style="padding:10px 16px;border:none;border-radius:10px;background:#F0E2C8;color:#8E1616;font-weight:700;cursor:pointer">Cancelar</button><button id="rev-confirm" style="padding:10px 16px;border:none;border-radius:10px;background:#8E1616;color:#fff;font-weight:700;cursor:pointer">Confirmar</button></div></div></div>
+</body>
+</html>
